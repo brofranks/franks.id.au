@@ -30,7 +30,7 @@ My research interests include programming languages, networks, and databases.
   <span>University of Washington</span>
   <div class="profile-details">
     <span>Doctor of Philosophy</span>
-    <span>Advisor: <a href="https://ratul.org/">Ratul Mahajan</a></span>
+    <span>Advisors: <a href="https://ratul.org/">Ratul Mahajan</a> and <a href="https://homes.cs.washington.edu/~suciu/">Dan Suciu</a></span>
   </div>
   <span class="profile-dates"><time datetime="2024">2024</time>–</span>
 </div>
@@ -65,6 +65,10 @@ My research interests include programming languages, networks, and databases.
 </div>
 
 <h2 id="research">Research</h2>
+
+- The information inequality problem is undecidable [[pdf]](https://raw.githubusercontent.com/brofranks/math/main/information-inequalities/paper/main.pdf)<br>
+  Brody Franks<br>
+  _Manuscript_, December 2026.
 
 - Network testing system [[pdf]](https://patentimages.storage.googleapis.com/26/18/a1/ba706c27cfdebe/US10819618.pdf)<br>
   Hiroshi Wada, Shaunak Joshi, Brody Franks, David Munro<br>
